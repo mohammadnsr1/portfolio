@@ -541,6 +541,10 @@ main {
   max-width: 72ch;
 }
 
+.project-note + .card-grid {
+  margin-top: 1.5rem;
+}
+
 .home-availability {
   display: inline-block;
   margin: -0.75rem 0 1.75rem;
